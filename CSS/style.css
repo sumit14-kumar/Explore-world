@@ -54,26 +54,28 @@ nav a{
 nav a:hover{
     background-color:#5d6f9f;
 }
-
+.head{
+    text-align:center;
+}
 /* Hero Section */
 
 .hero{
-    background-image:url("st.jpeg.webp");
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
-    height: 200%;;
+    background-image: url("../public/st.jpeg.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
+    height: 100vh;
 
-    text-align:center;
-    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
-    padding:2rem;
+    color: white;
+    text-align: center;
 }
+
  
 .service-card{
     display:grid;
@@ -82,6 +84,12 @@ nav a:hover{
 
     max-width:1200px;
     margin:auto;
+}
+.destination{
+
+    .h1{
+    text-align:center;
+}
 }
 
 
@@ -190,13 +198,7 @@ tr:hover{
     background-color:darkorange;
     transform:scale(1.05);
 }
-.destination{
-     text-align:center; 
-}
-.header{
-    color: aquamarine;
-}
-     
+  
 /* Sections */
 
 section{
